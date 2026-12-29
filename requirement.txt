@@ -1,0 +1,5 @@
+stremlit
+plotly
+pandas
+numpy
+openpyxl
